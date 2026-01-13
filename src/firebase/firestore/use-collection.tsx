@@ -1,10 +1,16 @@
 'use client';
 import { useCollection as useFirestoreCollection } from 'react-firebase-hooks/firestore';
 import type { DocumentData, Query } from 'firebase/firestore';
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 export function useCollection<T = DocumentData>(query: Query<T> | null) {
-  const [snapshot, loading, error] = useFirestoreCollection(query, {
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+  
+  const [snapshot, loading, error] = useFirestoreCollection(isClient ? query : null, {
     snapshotListenOptions: {
       includeMetadataChanges: true,
     },
@@ -20,5 +26,5 @@ export function useCollection<T = DocumentData>(query: Query<T> | null) {
     });
   }, [snapshot]);
 
-  return { data, loading, error };
+  return { data, loading: isClient ? loading : true, error };
 }
