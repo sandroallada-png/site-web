@@ -1,23 +1,24 @@
 'use client';
 
 import { useAuth } from '@/firebase/provider';
-import { useIdTokenResult, useAuthState } from 'react-firebase-hooks/auth';
+import { useIdToken, useAuthState } from 'react-firebase-hooks/auth';
+import type { User as FirebaseUser } from 'firebase/auth';
 
-export type User = ReturnType<typeof useIdTokenResult>['user'];
+export type User = FirebaseUser;
 
 export function useUser() {
   const auth = useAuth();
   const [user, loading, error] = useAuthState(auth);
-  const {
-    idTokenResult,
-    loading: idTokenResultLoading,
-    error: idTokenResultError,
-  } = useIdTokenResult(user, true);
+  const [idToken, idTokenLoading, idTokenError] = useIdToken(user);
+
+  // The useIdToken hook doesn't provide the full IdTokenResult,
+  // so we'll just return the user object for now.
+  // We can adapt this if claims are needed later.
 
   return {
     user,
-    idTokenResult,
-    loading: loading || idTokenResultLoading,
-    error: error || idTokenResultError,
+    idToken, // This is just the string token, not the result object
+    loading: loading || idTokenLoading,
+    error: error || idTokenError,
   };
 }

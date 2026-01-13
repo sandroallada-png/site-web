@@ -3,6 +3,8 @@ import { useMemo } from 'react';
 import type { Query, DocumentReference } from 'firebase/firestore';
 
 export * from './provider';
+export { initializeFirebase } from './init';
+export { FirebaseClientProvider } from './client-provider';
 export { useCollection } from './firestore/use-collection';
 export { useDoc } from './firestore/use-doc';
 export { useUser, type User } from './auth/use-user';
