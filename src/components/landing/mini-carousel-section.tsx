@@ -14,6 +14,7 @@ import type { CarouselItem as CarouselItemType } from '@/lib/types';
 import { initializeApp, getApps } from 'firebase/app';
 import { getFirestore, collection, getDocs, type Firestore } from 'firebase/firestore';
 import { firebaseConfig } from '@/firebase/config';
+import { placeholderImages as PlaceHolderImages } from '@/lib/placeholder-images.json';
 
 const buttonLabels = ['Voir', 'Tester', 'Acheter'];
 
@@ -44,7 +45,6 @@ export function MiniCarouselSection() {
         const itemsSnapshot = await getDocs(itemsCollectionRef);
         if (itemsSnapshot.empty) {
            // Fallback to static data if firestore is empty
-           const { PlaceHolderImages } = await import('@/lib/placeholder-images');
            const staticItems = PlaceHolderImages.filter(img => img.id.startsWith('carousel-')).map(img => ({
                id: img.id,
                imageUrl: img.imageUrl,
@@ -60,7 +60,6 @@ export function MiniCarouselSection() {
       } catch (error) {
         console.error("Failed to fetch carousel items, using fallback:", error);
          // Fallback to static data on error
-         const { PlaceHolderImages } = await import('@/lib/placeholder-images');
          const staticItems = PlaceHolderImages.filter(img => img.id.startsWith('carousel-')).map(img => ({
              id: img.id,
              imageUrl: img.imageUrl,
