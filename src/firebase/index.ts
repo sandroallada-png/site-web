@@ -1,31 +1,16 @@
-import { useState, useEffect } from 'react';
+'use client';
+import { useMemo } from 'react';
+import type { Query, DocumentReference } from 'firebase/firestore';
 
-// Mock user object
-const mockUser = {
-  uid: 'mock-user-123',
-  email: 'tester@example.com',
-  displayName: 'Alex Doe',
-  photoURL: 'https://i.pravatar.cc/150?u=alexdoe'
+export * from './provider';
+export { useCollection } from './firestore/use-collection';
+export { useDoc } from './firestore/use-doc';
+export { useUser, type User } from './auth/use-user';
+
+export const useMemoFirebase = (
+  factory: () => Query | DocumentReference | null,
+  deps: React.DependencyList
+) => {
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  return useMemo(factory, deps);
 };
-
-export type User = typeof mockUser;
-
-// This is a mock implementation of a useUser hook.
-// In a real application, you would implement this with Firebase Authentication.
-export function useUser() {
-  const [user, setUser] = useState<User | null>(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    // Simulate fetching user data
-    const timer = setTimeout(() => {
-      // To test the logged-out state, change mockUser to null
-      setUser(mockUser); 
-      setLoading(false);
-    }, 500);
-
-    return () => clearTimeout(timer);
-  }, []);
-
-  return { user, loading };
-}

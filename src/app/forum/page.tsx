@@ -293,5 +293,3 @@ function ForumCategory({ icon, title, description, threads }: ForumCategoryProps
     </Card>
   )
 }
-
-    

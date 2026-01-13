@@ -82,7 +82,7 @@ export default function MarketPage() {
         category: p.category
     }));
     return [...staticItems, ...dynamicItems];
-  }, [approvedPublications, staticRecipesAndGuides]);
+  }, [approvedPublications]);
 
 
   return (
@@ -228,7 +228,7 @@ export default function MarketPage() {
                             alt={item.description}
                             fill
                             className="object-cover transition-transform duration-300 md:group-hover:scale-105"
-                            data-ai-hint={item.imageHint || 'food item'}
+                            data-ai-hint={item.imageHint}
                           />
                            <div className="absolute inset-0 flex flex-col items-center justify-end bg-gradient-to-t from-black/60 via-black/20 to-transparent p-2 text-center transition-opacity duration-300 opacity-100 sm:opacity-0 sm:group-hover:from-black/70 sm:group-hover:via-black/30 sm:group-hover:opacity-100">
                             {item.title && (
@@ -377,5 +377,3 @@ function ProductCard({ product }: ProductCardProps) {
     </Card>
   );
 }
-
-    
