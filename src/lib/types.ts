@@ -30,4 +30,15 @@ export type Promotion = {
     isActive: boolean;
 };
 
+export type Publication = {
+    id: string;
+    title: string;
+    description: string;
+    imageUrl: string;
+    price?: string;
+    category: 'recipe' | 'guide';
+    status: 'pending' | 'approved' | 'rejected';
+    userId: string;
+    createdAt: Timestamp;
+};
     

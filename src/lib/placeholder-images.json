@@ -71,6 +71,168 @@
       "description": "A person writing in a planner with healthy food around",
       "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "meal planning"
+    },
+    {
+      "id": "market-fresh-1",
+      "title": "Avocats Hass Bio",
+      "description": "Lot de 3 avocats crémeux, parfaits pour vos toasts et salades.",
+      "imageUrl": "https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhdm9jYWRvc3xlbnwwfHx8fDE3NjgzMTY3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "avocados",
+      "price": "4.50€",
+      "category": "fresh"
+    },
+    {
+      "id": "market-fresh-2",
+      "title": "Tomates Cœur de Bœuf",
+      "description": "500g de tomates juteuses et pleines de saveur, cultivées localement.",
+      "imageUrl": "https://images.unsplash.com/photo-1524593166156-312f362cada0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0b21hdG9lc3xlbnwwfHx8fDE3NjgyNTAwNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tomatoes",
+      "price": "3.80€",
+      "category": "fresh"
+    },
+    {
+      "id": "market-fresh-3",
+      "title": "Brocolis Frais",
+      "description": "Tête de brocoli croquante, riche en vitamines et nutriments.",
+      "imageUrl": "https://images.unsplash.com/photo-1685504445355-0e7bdf90d415?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicm9jY29saXxlbnwwfHx8fDE3NjgzMTY3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "broccoli",
+      "price": "2.20€",
+      "category": "fresh"
+    },
+    {
+      "id": "market-fresh-4",
+      "title": "Pavé de Saumon Écossais",
+      "description": "2x150g de saumon Label Rouge, idéal pour une cuisson saine.",
+      "imageUrl": "https://images.unsplash.com/photo-1499125562588-29fb8a56b5d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYWxtb24lMjBmaWxsZXR8ZW58MHx8fHwxNzY4MzAxMDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salmon fillet",
+      "price": "12.90€",
+      "category": "fresh"
+    },
+    {
+      "id": "market-spices-1",
+      "title": "Paprika Fumé Doux",
+      "description": "Pot de 50g. Apportez une saveur fumée et colorée à vos plats.",
+      "imageUrl": "https://images.unsplash.com/photo-1743193143066-29d976eb6edd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbW9rZWQlMjBwYXByaWthfGVufDB8fHx8MTc2ODMxNjcyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smoked paprika",
+      "price": "3.50€",
+      "category": "spices"
+    },
+    {
+      "id": "market-spices-2",
+      "title": "Herbes de Provence",
+      "description": "Mélange de 30g de thym, romarin, sarriette et origan de Provence.",
+      "imageUrl": "https://images.unsplash.com/photo-1758705739548-2454ee6342d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcm92ZW5jZSUyMGhlcmJzfGVufDB8fHx8MTc2ODMxNjcyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "provence herbs",
+      "price": "2.90€",
+      "category": "spices"
+    },
+    {
+      "id": "market-spices-3",
+      "title": "Piment d'Espelette AOP",
+      "description": "Pot de 40g. La chaleur douce et fruitée du Pays Basque.",
+      "imageUrl": "https://images.unsplash.com/photo-1589719325925-24d207b420cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxlc3BlbGV0dGUlMjBwZXBwZXJ8ZW58MHx8fHwxNzY4MzE2NzIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "espelette pepper",
+      "price": "5.80€",
+      "category": "spices"
+    },
+    {
+      "id": "market-spices-4",
+      "title": "Curry Madras en Poudre",
+      "description": "Mélange de 60g d'épices pour des currys indiens authentiques.",
+      "imageUrl": "https://images.unsplash.com/photo-1637341284945-628baa4fb7cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjdXJyeSUyMHBvd2RlcnxlbnwwfHx8fDE3NjgzMTY3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "curry powder",
+      "price": "4.20€",
+      "category": "spices"
+    },
+    {
+      "id": "market-prepared-1",
+      "title": "Buddha Bowl Végétarien",
+      "description": "Quinoa, pois chiches, patate douce, avocat et sauce tahini. Prêt à manger.",
+      "imageUrl": "https://images.unsplash.com/photo-1599020792689-9fde458e7e17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxidWRkaGElMjBib3dsfGVufDB8fHx8MTc2ODMxNjcyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "buddha bowl",
+      "price": "9.90€",
+      "category": "prepared"
+    },
+    {
+      "id": "market-prepared-2",
+      "title": "Box de Meal Prep",
+      "description": "3 repas sains et équilibrés pour vos déjeuners de la semaine.",
+      "imageUrl": "https://images.unsplash.com/photo-1597974828431-9078248d8cc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZWFsJTIwcHJlcCUyMGJveGVzfGVufDB8fHx8MTc2ODMxNjcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meal prep boxes",
+      "price": "28.00€",
+      "category": "prepared"
+    },
+    {
+      "id": "market-prepared-3",
+      "title": "Wrap Poulet & Avocat",
+      "description": "Wrap frais et savoureux, idéal pour un repas rapide sur le pouce.",
+      "imageUrl": "https://images.unsplash.com/photo-1666819604634-98dd67634148?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlja2VuJTIwd3JhcHxlbnwwfHx8fDE3NjgyNDQwMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken wrap",
+      "price": "7.50€",
+      "category": "prepared"
+    },
+    {
+      "id": "market-prepared-4",
+      "title": "Salade de Quinoa en Pot",
+      "description": "Salade étagée pratique et saine. Agitez et dégustez !",
+      "imageUrl": "https://images.unsplash.com/photo-1633040247984-d8af66f7285b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzYWxhZCUyMGphcnxlbnwwfHx8fDE3NjgzMTY3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salad jar",
+      "price": "8.20€",
+      "category": "prepared"
+    },
+    {
+      "id": "market-restaurant-1",
+      "title": "Sushi Shop - Menu Fit",
+      "description": "Découvrez le menu sain de notre partenaire Sushi Shop.",
+      "imageUrl": "https://images.unsplash.com/photo-1554502078-ef0fc409efce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdXNoaSUyMHJlc3RhdXJhbnR8ZW58MHx8fHwxNzY4MzE1MjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi restaurant",
+      "price": "€€",
+      "category": "restaurant"
+    },
+    {
+      "id": "market-restaurant-2",
+      "title": "Salad'Bar Green Life",
+      "description": "Composez votre salade sur-mesure avec des produits frais.",
+      "imageUrl": "https://images.unsplash.com/photo-1616668856493-9df876327739?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzYWxhZCUyMGJhcnxlbnwwfHx8fDE3NjgzMTY3MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salad bar",
+      "price": "€",
+      "category": "restaurant"
+    },
+    {
+      "id": "market-restaurant-3",
+      "title": "Pasta Fresca & Co",
+      "description": "Des pâtes fraîches et des sauces maison pour un plaisir sans culpabilité.",
+      "imageUrl": "https://images.unsplash.com/photo-1724232860199-ca42e61ddb43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpdGFsaWFuJTIwcmVzdGF1cmFudHxlbnwwfHx8fDE3NjgyMzQ5NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "italian restaurant",
+      "price": "€€",
+      "category": "restaurant"
+    },
+    {
+      "id": "market-restaurant-4",
+      "title": "Le Café Vegan",
+      "description": "Brunchs et plats 100% végétaux, gourmands et créatifs.",
+      "imageUrl": "https://images.unsplash.com/photo-1641209751455-8ef2caab1d99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWdhbiUyMGNhZmV8ZW58MHx8fHwxNzY4MzE2NzIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vegan cafe",
+      "price": "€€",
+      "category": "restaurant"
+    },
+    {
+      "id": "market-recipe-1",
+      "title": "Recettes de Smoothies",
+      "description": "Un e-book avec 20 recettes de smoothies pour faire le plein d'énergie.",
+      "imageUrl": "https://images.unsplash.com/photo-1557349964-34f68e722d29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbW9vdGhpZSUyMHJlY2lwZSUyMGJvb2t8ZW58MHx8fHwxNzY4MzE2NzIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smoothie recipe book",
+      "price": "Gratuit",
+      "category": "recipe"
+    },
+    {
+      "id": "market-guide-1",
+      "title": "Guide de la Nutrition",
+      "description": "Les bases d'une alimentation saine expliquées simplement par nos experts.",
+      "imageUrl": "https://images.unsplash.com/photo-1740560052706-fd75ee856b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxudXRyaXRpb24lMjBndWlkZXxlbnwwfHx8fDE3NjgzMTY3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nutrition guide",
+      "price": "4.99€",
+      "category": "guide"
     }
   ]
 }
