@@ -52,7 +52,7 @@ import ReactMarkdown from 'react-markdown';
 import { useUser } from '@/firebase';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { FeedbackForm } from '@/components/landing/feedback-form';
-import { placeholderImages as PlaceHolderImagesData } from '@/lib/placeholder-images.json';
+import PlaceHolderImagesData from '@/lib/placeholder-images.json';
 
 const placeholderImages = PlaceHolderImagesData.placeholderImages;
 
