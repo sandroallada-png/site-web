@@ -21,3 +21,13 @@ export type Message = {
   sender: 'user' | 'ai';
   text: string;
 };
+
+export type Promotion = {
+    id: string;
+    title: string;
+    imageUrl: string;
+    link: string;
+    isActive: boolean;
+};
+
+    
