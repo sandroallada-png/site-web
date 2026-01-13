@@ -8,8 +8,13 @@ export type User = FirebaseUser;
 
 export function useUser() {
   const auth = useAuth();
+  // useAuthState est sécuritaire à utiliser, car il gère l'état initial.
   const [user, loading, error] = useAuthState(auth);
-  const [idToken, idTokenLoading, idTokenError] = useIdToken(user);
+
+  // Correction : Nous utilisons maintenant 'auth' directement.
+  // useIdToken gérera en interne l'attente de l'utilisateur.
+  // Cela évite de passer un objet `user` qui pourrait être `null` au départ.
+  const [idToken, idTokenLoading, idTokenError] = useIdToken(auth);
 
   return {
     user,
