@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Une table remplie de légumes frais et colorés, de fruits et d'ingrédients sains, filmée d'en haut.",
+      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "spaghetti-bolognese",
+      "description": "Un grand classique réconfortant, facile à préparer et apprécié de tous.",
+      "imageUrl": "https://images.unsplash.com/photo-1605888969139-42cca4308aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGFnaGV0dGllfGVufDB8fHx8fDE3NjU1NjI4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaghetti bolognese"
+    },
+    {
+      "id": "chicken-caesar-salad",
+      "description": "Une salade complète, saine et savoureuse, parfaite pour un déjeuner léger mais nourrissant.",
+      "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "chicken caesar salad"
+    },
+    {
+      "id": "chicken-curry",
+      "description": "Un plat exotique et crémeux, qui vous fera voyager le temps d'un repas.",
+      "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "chicken curry"
+    },
+    {
+      "id": "carousel-1",
+      "description": "Fresh vegetables on a market stall",
+      "imageUrl": "https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmcmVzaCUyMHZlZ2V0YWJsZXN8ZW58MHx8fHwxNzY4MjAzMzAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh vegetables"
+    },
+    {
+      "id": "carousel-2",
+      "description": "A person jogging at sunrise",
+      "imageUrl": "https://images.unsplash.com/photo-1494390248081-4e521a5940db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVhbHRoeSUyMGxpZmVzdHlsZXxlbnwwfHx8fDE3NjgyNDYwMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy lifestyle"
+    },
+    {
+      "id": "carousel-3",
+      "description": "A well-prepared healthy meal in a bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1510629954389-c1e0da47d414?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWFsdGh5JTIwbWVhbHxlbnwwfHx8fDE3NjgyMTM1Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy meal"
+    },
+    {
+      "id": "carousel-4",
+      "description": "A selection of spices",
+      "imageUrl": "https://images.unsplash.com/photo-1601195496172-6efd860de307?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcGljZXMlMjBjb29raW5nfGVufDB8fHx8MTc2ODMwMzc5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spices cooking"
+    },
+    {
+      "id": "carousel-5",
+      "description": "A person using a cooking app on a phone",
+      "imageUrl": "https://images.unsplash.com/photo-1623059265421-2dc2a04f10f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb29raW5nJTIwYXBwfGVufDB8fHx8MTc2ODMwMzc5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking app"
+    },
+    {
+      "id": "carousel-6",
+      "description": "A family cooking together",
+      "imageUrl": "https://images.unsplash.com/photo-1577048982771-1960014bde8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYW1pbHklMjBjb29raW5nfGVufDB8fHx8MTc2ODMwMzc5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family cooking"
+    },
+    {
+      "id": "carousel-7",
+      "description": "A delicious looking pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1559978137-8c560d91e9e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZWxpY2lvdXMlMjBwaXp6YXxlbnwwfHx8fDE3NjgyMjc0MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "delicious pizza"
+    }
+  ]
 }
