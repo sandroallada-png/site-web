@@ -52,7 +52,9 @@ import ReactMarkdown from 'react-markdown';
 import { useUser } from '@/firebase';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { FeedbackForm } from '@/components/landing/feedback-form';
-import { placeholderImages as PlaceHolderImages } from '@/lib/placeholder-images.json';
+import { placeholderImages as PlaceHolderImagesData } from '@/lib/placeholder-images.json';
+
+const placeholderImages = PlaceHolderImagesData.placeholderImages;
 
 const howItWorks = [
   {
@@ -110,7 +112,7 @@ const staticMealSuggestions = [
         origin: 'Italienne',
         cookingTime: '35 min',
         description: "Un grand classique réconfortant, facile à préparer et apprécié de tous.",
-        imageUrl: 'https://images.unsplash.com/photo-1605888969139-42cca4308aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGFnaGV0dGllfGVufDB8fHx8MTc2NTU2Mjg3OXww&ixlib=rb-4.1.0&q=80&w=1080',
+        imageUrl: placeholderImages.find(img => img.id === 'spaghetti-bolognese')?.imageUrl,
         imageHint: 'spaghetti bolognese'
     },
     {
@@ -120,7 +122,7 @@ const staticMealSuggestions = [
         origin: 'Mondiale',
         cookingTime: '20 min',
         description: "Une salade complète, saine et savoureuse, parfaite pour un déjeuner léger mais nourrissant.",
-        imageUrl: 'https://images.unsplash.com/photo-1550304943-4f24f54ddde9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        imageUrl: placeholderImages.find(img => img.id === 'chicken-caesar-salad')?.imageUrl,
         imageHint: 'chicken caesar salad'
     },
     {
@@ -130,7 +132,7 @@ const staticMealSuggestions = [
         origin: 'Asiatique',
         cookingTime: '30 min',
         description: "Un plat exotique et crémeux, qui vous fera voyager le temps d'un repas.",
-        imageUrl: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+        imageUrl: placeholderImages.find(img => img.id === 'chicken-curry')?.imageUrl,
         imageHint: 'chicken curry'
     }
 ];
@@ -138,7 +140,7 @@ const staticMealSuggestions = [
 
 const buttonLabels = ['Voir', 'Tester', 'Acheter'];
 
-const heroImage = PlaceHolderImages.find(img => img.id === 'hero');
+const heroImage = placeholderImages.find(img => img.id === 'hero');
 
 const animatedHeadlines = [
   "qui prépare aujourd'hui?",
@@ -147,7 +149,7 @@ const animatedHeadlines = [
 
 // Re-usable MealSuggestionCard component from the original file
 function MealSuggestionCard({ imageUrl, imageHint, title, description }: {
-  imageUrl: string;
+  imageUrl?: string;
   imageHint: string;
   title: string;
   description: string;
@@ -156,14 +158,14 @@ function MealSuggestionCard({ imageUrl, imageHint, title, description }: {
     <Card className="overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
       <CardHeader className="p-0">
         <div className="relative aspect-[4/3] w-full">
-          <Image
+          {imageUrl ? <Image
             src={imageUrl}
             alt={title}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className="object-cover"
             data-ai-hint={imageHint}
-          />
+          /> : <Skeleton className="w-full h-full" />}
         </div>
       </CardHeader>
       <CardContent className="p-6">
@@ -316,7 +318,7 @@ export default function LandingPage() {
         const itemsCollectionRef = collection(firestore as Firestore, 'carouselItems');
         const itemsSnapshot = await getDocs(itemsCollectionRef);
         if (itemsSnapshot.empty) {
-           const staticItems = PlaceHolderImages.filter(img => img.id.startsWith('carousel-')).map(img => ({
+           const staticItems = placeholderImages.filter(img => img.id.startsWith('carousel-')).map(img => ({
                id: img.id,
                imageUrl: img.imageUrl,
                title: img.description,
@@ -330,7 +332,7 @@ export default function LandingPage() {
         }
       } catch (error) {
         console.error("Failed to fetch carousel items, using fallback:", error);
-         const staticItems = PlaceHolderImages.filter(img => img.id.startsWith('carousel-')).map(img => ({
+         const staticItems = placeholderImages.filter(img => img.id.startsWith('carousel-')).map(img => ({
              id: img.id,
              imageUrl: img.imageUrl,
              title: img.description,
@@ -542,7 +544,7 @@ export default function LandingPage() {
                     key={suggestion.id}
                     title={suggestion.name ?? 'Repas suggéré'}
                     description={suggestion.description}
-                    imageUrl={suggestion.imageUrl || `https://picsum.photos/seed/${suggestion.name.replace(/\s/g, '-')}/600/400`}
+                    imageUrl={suggestion.imageUrl}
                     imageHint={`${suggestion.category} ${suggestion.origin}`}
                   />
                 ))}
