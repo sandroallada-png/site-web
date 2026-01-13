@@ -9,7 +9,7 @@
     {
       "id": "spaghetti-bolognese",
       "description": "Un grand classique réconfortant, facile à préparer et apprécié de tous.",
-      "imageUrl": "https://images.unsplash.com/photo-1605888969139-42cca4308aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGFnaGV0dGllfGVufDB8fHx8fDE3NjU1NjI4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605888969139-42cca4308aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGFnaGV0dGllfGVufDB8fHx8MTc2NTU2Mjg3OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "spaghetti bolognese"
     },
     {
@@ -65,6 +65,12 @@
       "description": "A delicious looking pizza",
       "imageUrl": "https://images.unsplash.com/photo-1559978137-8c560d91e9e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZWxpY2lvdXMlMjBwaXp6YXxlbnwwfHx8fDE3NjgyMjc0MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "delicious pizza"
+    },
+    {
+      "id": "feature-1",
+      "description": "A person writing in a planner with healthy food around",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "meal planning"
     }
   ]
 }
