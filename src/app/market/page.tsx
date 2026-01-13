@@ -82,7 +82,7 @@ export default function MarketPage() {
         category: p.category
     }));
     return [...staticItems, ...dynamicItems];
-  }, [approvedPublications]);
+  }, [approvedPublications, staticRecipesAndGuides]);
 
 
   return (
@@ -377,3 +377,5 @@ function ProductCard({ product }: ProductCardProps) {
     </Card>
   );
 }
+
+    
