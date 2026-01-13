@@ -297,7 +297,7 @@ export default function LandingPage() {
     setIsLoadingTestimonials(true);
     try {
         const feedbacksRef = collection(db, 'feedbacks');
-        const q = query(feedbacksRef, where('rating', '>=', 4), orderBy('rating', 'desc'), orderBy('createdAt', 'desc'), limit(3));
+        const q = query(feedbacksRef, where('rating', '>=', 4), orderBy('createdAt', 'desc'), limit(3));
         const feedbacksSnapshot = await getDocs(q);
         const positiveFeedbacks = feedbacksSnapshot.docs.map(doc => ({ ...doc.data(), id: doc.id } as Feedback));
         
@@ -778,4 +778,5 @@ export default function LandingPage() {
       </Popover>
     </div>
   );
-}
+
+    
