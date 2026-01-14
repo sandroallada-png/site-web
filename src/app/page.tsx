@@ -274,12 +274,12 @@ export default function LandingPage() {
   const fetchTestimonials = async (db: Firestore) => {
     setIsLoadingTestimonials(true);
     try {
-        const feedbacksRef = collection(db, 'feedbacks');
-        const q = query(feedbacksRef, orderBy('createdAt', 'desc'), limit(3));
-        const feedbacksSnapshot = await getDocs(q);
-        const positiveFeedbacks = feedbacksSnapshot.docs.map(doc => ({ ...doc.data(), id: doc.id } as Feedback));
-        
-        setTestimonials(positiveFeedbacks);
+      const feedbacksRef = collection(db, 'feedbacks');
+      const q = query(feedbacksRef, orderBy('createdAt', 'desc'), limit(3));
+      const feedbacksSnapshot = await getDocs(q);
+      const positiveFeedbacks = feedbacksSnapshot.docs.map(doc => ({ ...doc.data(), id: doc.id } as Feedback));
+      
+      setTestimonials(positiveFeedbacks);
     } catch (error) {
         console.error("Failed to fetch feedbacks:", error);
     } finally {
@@ -677,7 +677,7 @@ export default function LandingPage() {
                 size="icon"
                 className="fixed bottom-6 right-6 z-50 h-16 w-16 rounded-full shadow-lg p-0 overflow-hidden"
             >
-                <Image src="/favicon.ico" alt="Assistant personnel" width={64} height={64} className="object-cover" />
+                <Image src="/flex-bot.png" alt="Assistant Flex-Bot" width={64} height={64} className="object-cover" />
                 <span className="sr-only">Assistant personnel</span>
             </Button>
         </PopoverTrigger>
