@@ -79,28 +79,19 @@ const howItWorks = [
 
 const partners = [
     {
-        icon: <CookingPot className="h-10 w-10 text-foreground" />,
+        icon: <CookingPot className="h-10 w-10 text-primary" />,
         title: 'Restaurants Partenaires',
         description: 'Mangez sainement même à l\'extérieur. Découvrez notre sélection de restaurants approuvés par nos nutritionnistes.',
-        link: '/register',
-        videoSrc: partnerVideos.find(v => v.id === 'restaurants')?.src ?? '',
-        videoOverlayText: 'Chaud ce week-end'
     },
     {
-        icon: <ShoppingCart className="h-10 w-10 text-foreground" />,
+        icon: <ShoppingCart className="h-10 w-10 text-primary" />,
         title: 'Épiceries & Supermarchés',
         description: 'Générez votre liste de courses optimisée et faites-vous livrer les meilleurs produits frais directement chez vous.',
-        link: '/register',
-        videoSrc: partnerVideos.find(v => v.id === 'groceries')?.src ?? '',
-        videoOverlayText: 'Promo lancée'
     },
     {
-        icon: <Package className="h-10 w-10 text-foreground" />,
+        icon: <Package className="h-10 w-10 text-primary" />,
         title: 'Kits Repas à Cuisiner',
         description: 'Recevez chaque semaine des box avec tous les ingrédients nécessaires pour préparer vos repas en moins de 20 minutes.',
-        link: '/register',
-        videoSrc: partnerVideos.find(v => v.id === 'meal-kits')?.src ?? '',
-        videoOverlayText: 'Nouveau Kit !'
     }
 ];
 
@@ -176,32 +167,14 @@ function MealSuggestionCard({ imageUrl, imageHint, title, description }: {
   );
 }
 
-// Re-usable VideoCard component from the original file
-function VideoCard({ icon, title, description, link, videoSrc, videoOverlayText }: {
+// Simplified PartnerCard component
+function PartnerCard({ icon, title, description }: {
   icon: React.ReactNode;
   title: string;
   description: string;
-  link: string;
-  videoSrc: string;
-  videoOverlayText: string;
 }) {
-  const videoRef = useRef<HTMLVideoElement>(null);
-
-  const handleMouseEnter = () => {
-    videoRef.current?.play();
-  };
-
-  const handleMouseLeave = () => {
-    videoRef.current?.pause();
-    if(videoRef.current) videoRef.current.currentTime = 0;
-  };
-
   return (
-    <Card
-      className="group overflow-hidden shadow-lg transition-all duration-300 hover:shadow-primary/20 hover:-translate-y-1"
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
-    >
+    <Card className="group overflow-hidden shadow-lg transition-all duration-300 hover:shadow-primary/20 hover:-translate-y-1 h-full flex flex-col">
       <CardHeader>
         <div className="flex items-start gap-4">
           <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
@@ -210,27 +183,8 @@ function VideoCard({ icon, title, description, link, videoSrc, videoOverlayText 
           <CardTitle className="text-xl pt-1">{title}</CardTitle>
         </div>
       </CardHeader>
-      <CardContent className="space-y-4">
-        <div className="relative aspect-video overflow-hidden rounded-md">
-          <video
-            ref={videoRef}
-            src={videoSrc}
-            muted
-            loop
-            playsInline
-            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-          />
-          <div className="absolute inset-0 bg-black/20 transition-colors group-hover:bg-black/40"></div>
-           <div className="absolute bottom-2 right-2 rounded-md bg-black/50 px-2 py-1 text-xs text-white backdrop-blur-sm">
-            {videoOverlayText}
-          </div>
-        </div>
+      <CardContent className="flex-grow">
         <CardDescription>{description}</CardDescription>
-        <Button variant="link" asChild className="p-0 h-auto text-primary hover:text-primary/80">
-          <Link href={link}>
-            En savoir plus <ArrowRight className="ml-2 h-4 w-4" />
-          </Link>
-        </Button>
       </CardContent>
     </Card>
   );
@@ -297,7 +251,7 @@ export default function LandingPage() {
     setIsLoadingTestimonials(true);
     try {
         const feedbacksRef = collection(db, 'feedbacks');
-        const q = query(feedbacksRef, where('rating', '>=', 4), orderBy('createdAt', 'desc'), limit(3));
+        const q = query(feedbacksRef, orderBy('createdAt', 'desc'), limit(3));
         const feedbacksSnapshot = await getDocs(q);
         const positiveFeedbacks = feedbacksSnapshot.docs.map(doc => ({ ...doc.data(), id: doc.id } as Feedback));
         
@@ -513,14 +467,11 @@ export default function LandingPage() {
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
               {partners.map((partner, index) => (
-                <VideoCard
+                <PartnerCard
                   key={index}
                   icon={partner.icon}
                   title={partner.title}
                   description={partner.description}
-                  link={partner.link}
-                  videoSrc={partner.videoSrc}
-                  videoOverlayText={partner.videoOverlayText}
                 />
               ))}
             </div>
