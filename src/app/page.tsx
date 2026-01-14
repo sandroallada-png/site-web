@@ -675,7 +675,7 @@ export default function LandingPage() {
             <Button
                 variant="ghost"
                 size="icon"
-                className="fixed bottom-6 right-6 z-50 h-16 w-16 rounded-full shadow-lg p-0 overflow-hidden"
+                className="fixed bottom-6 right-6 z-50 h-16 w-16 rounded-full shadow-lg p-0 overflow-hidden animate-pulse"
             >
                 <Image src="/flex-bot.png" alt="Assistant Flex-Bot" width={64} height={64} className="object-cover" />
                 <span className="sr-only">Assistant personnel</span>
@@ -755,5 +755,7 @@ export default function LandingPage() {
     </div>
   );
 }
+
+    
 
     
