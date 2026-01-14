@@ -673,7 +673,7 @@ export default function LandingPage() {
       <Popover>
         <PopoverTrigger asChild>
             <Button
-                variant="default"
+                variant="ghost"
                 size="icon"
                 className="fixed bottom-6 right-6 z-50 h-16 w-16 rounded-full shadow-lg p-0 overflow-hidden"
             >
