@@ -672,14 +672,14 @@ export default function LandingPage() {
 
       <Popover>
         <PopoverTrigger asChild>
-          <Button
-            variant="default"
-            size="icon"
-            className="fixed bottom-6 right-6 z-50 h-16 w-16 rounded-full shadow-lg"
-          >
-            <BotMessageSquare className="h-8 w-8" />
-            <span className="sr-only">Assistant personnel</span>
-          </Button>
+            <Button
+                variant="default"
+                size="icon"
+                className="fixed bottom-6 right-6 z-50 h-16 w-16 rounded-full shadow-lg p-0 overflow-hidden"
+            >
+                <Image src="/favicon.ico" alt="Assistant personnel" width={64} height={64} className="object-cover" />
+                <span className="sr-only">Assistant personnel</span>
+            </Button>
         </PopoverTrigger>
         <PopoverContent className="w-80 mr-4 mb-2 p-0" side="top" align="end">
           <div className="flex h-[28rem] flex-col">
@@ -755,3 +755,5 @@ export default function LandingPage() {
     </div>
   );
 }
+
+    
