@@ -15,7 +15,8 @@ import {
   Send,
   Loader2,
   PlusCircle,
-  ArrowRight
+  ArrowRight,
+  Clock
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Logo } from '@/components/icons/logo';
@@ -23,11 +24,11 @@ import {
   Card,
   CardContent,
   CardDescription,
+  CardFooter,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { partnerVideos } from '@/lib/partner-videos';
 import {
   Carousel,
   CarouselContent,
@@ -44,7 +45,7 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { chatAction } from '@/app/actions';
 import { Header } from '@/components/layout/header';
 import { initializeApp, getApps } from 'firebase/app';
-import { getFirestore, collection, getDocs, query, where, orderBy, limit, type Firestore } from 'firebase/firestore';
+import { getFirestore, collection, getDocs, query, orderBy, limit, type Firestore } from 'firebase/firestore';
 import { firebaseConfig } from '@/firebase/config';
 import type { CarouselItem as CarouselItemType, Feedback, Message } from '@/lib/types';
 import { Skeleton } from '@/components/ui/skeleton';
@@ -138,34 +139,57 @@ const animatedHeadlines = [
   "on mange quoi aujourd'hui?",
 ];
 
-// Re-usable MealSuggestionCard component from the original file
-function MealSuggestionCard({ imageUrl, imageHint, title, description }: {
+function MealSuggestionCard({
+  imageUrl,
+  imageHint,
+  title,
+  description,
+  cookingTime,
+}: {
   imageUrl?: string;
   imageHint: string;
   title: string;
   description: string;
+  cookingTime: string;
 }) {
   return (
-    <Card className="overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-      <CardHeader className="p-0">
+    <Card className="overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1 flex flex-col">
+      <CardHeader className="p-0 relative">
         <div className="relative aspect-[4/3] w-full">
-          {imageUrl ? <Image
-            src={imageUrl}
-            alt={title}
-            fill
-            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-            className="object-cover"
-            data-ai-hint={imageHint}
-          /> : <Skeleton className="w-full h-full" />}
+          {imageUrl ? (
+            <Image
+              src={imageUrl}
+              alt={title}
+              fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover"
+              data-ai-hint={imageHint}
+            />
+          ) : (
+            <Skeleton className="w-full h-full" />
+          )}
         </div>
+        <Badge
+          variant="secondary"
+          className="absolute top-3 right-3"
+        >
+          <Clock className="mr-1.5 h-4 w-4" />
+          {cookingTime}
+        </Badge>
       </CardHeader>
-      <CardContent className="p-6">
+      <CardContent className="p-6 flex-grow">
         <CardTitle className="mb-2 text-xl font-headline">{title}</CardTitle>
         <CardDescription>{description}</CardDescription>
       </CardContent>
+      <CardFooter className="p-6 pt-0">
+          <Button variant="outline" className="w-full" asChild>
+            <Link href="/register">Voir la recette</Link>
+          </Button>
+      </CardFooter>
     </Card>
   );
 }
+
 
 // Simplified PartnerCard component
 function PartnerCard({ icon, title, description }: {
@@ -497,6 +521,7 @@ export default function LandingPage() {
                     description={suggestion.description}
                     imageUrl={suggestion.imageUrl}
                     imageHint={`${suggestion.category} ${suggestion.origin}`}
+                    cookingTime={suggestion.cookingTime}
                   />
                 ))}
             </div>
@@ -729,5 +754,4 @@ export default function LandingPage() {
       </Popover>
     </div>
   );
-
-    
+}
