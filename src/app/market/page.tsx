@@ -1,3 +1,4 @@
+
 'use client';
 
 import Image from 'next/image';
@@ -242,7 +243,7 @@ export default function MarketPage() {
                               className="mt-2 h-8 md:translate-y-2 md:transition-all md:duration-300 md:group-hover:translate-y-0"
                               asChild
                             >
-                              <Link href="/register">{buttonLabels[index % buttonLabels.length]}</Link>
+                              <Link href="https://app.mycookflex.com/login">{buttonLabels[index % buttonLabels.length]}</Link>
                             </Button>
                           </div>
                       </div>
@@ -368,12 +369,16 @@ function ProductCard({ product }: ProductCardProps) {
       <CardFooter className="p-4 pt-0">
         <div className="flex w-full items-center justify-between">
           <p className="text-lg font-bold text-primary">{product.price}</p>
-          <Button variant="default" size="sm">
-            {showCartIcon ? <ShoppingCart className="mr-2 h-4 w-4" /> : null}
-            {actionText}
+          <Button variant="default" size="sm" asChild>
+             <Link href="https://app.mycookflex.com/login">
+                {showCartIcon ? <ShoppingCart className="mr-2 h-4 w-4" /> : null}
+                {actionText}
+             </Link>
           </Button>
         </div>
       </CardFooter>
     </Card>
   );
 }
+
+    

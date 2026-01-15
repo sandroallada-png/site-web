@@ -1,3 +1,4 @@
+
 'use client';
 
 import Image from 'next/image';
@@ -177,9 +178,11 @@ export default function ForumPage() {
                 <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
                 <Input placeholder="Rechercher un sujet, un utilisateur..." className="w-full rounded-full bg-muted pl-10 py-6 text-base" />
               </div>
-              <Button size="lg" className="w-full sm:w-auto">
-                <PlusCircle className="mr-2 h-5 w-5" />
-                Nouveau Sujet
+              <Button size="lg" className="w-full sm:w-auto" asChild>
+                <Link href="https://app.mycookflex.com/login">
+                  <PlusCircle className="mr-2 h-5 w-5" />
+                  Nouveau Sujet
+                </Link>
               </Button>
             </div>
             
@@ -288,8 +291,12 @@ function ForumCategory({ icon, title, description, threads }: ForumCategoryProps
         ))}
       </CardContent>
       <CardFooter>
-          <Button variant="outline" className="w-full">Voir plus</Button>
+          <Button variant="outline" className="w-full" asChild>
+              <Link href="#">Voir plus</Link>
+          </Button>
       </CardFooter>
     </Card>
   )
 }
+
+    

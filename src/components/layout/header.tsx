@@ -139,11 +139,11 @@ export function Header() {
             </Button>
           ) : user ? (
             <Button asChild className="hidden md:inline-flex">
-              <Link href="/dashboard">Tableau de bord</Link>
+              <Link href="https://app.mycookflex.com/login">Tableau de bord</Link>
             </Button>
           ) : (
             <Button asChild className="hidden md:inline-flex">
-              <Link href="/register">Commencer</Link>
+              <Link href="https://app.mycookflex.com/login">Commencer</Link>
             </Button>
           )}
         <Sheet>
@@ -190,11 +190,11 @@ export function Header() {
                   </Button>
                 ) : user ? (
                   <Button asChild size="lg" className="mt-4">
-                    <Link href="/dashboard">Tableau de bord</Link>
+                    <Link href="https://app.mycookflex.com/login">Tableau de bord</Link>
                   </Button>
                 ) : (
                   <Button asChild size="lg" className="mt-4">
-                    <Link href="/register">Commencer</Link>
+                    <Link href="https://app.mycookflex.com/login">Commencer</Link>
                   </Button>
                 )}
             </nav>
@@ -204,3 +204,5 @@ export function Header() {
     </header>
   );
 }
+
+    

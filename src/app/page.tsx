@@ -183,7 +183,7 @@ function MealSuggestionCard({
       </CardContent>
       <CardFooter className="p-6 pt-0">
           <Button variant="outline" className="w-full" asChild>
-            <Link href="/register">Voir la recette</Link>
+            <Link href="https://app.mycookflex.com/login">Voir la recette</Link>
           </Button>
       </CardFooter>
     </Card>
@@ -439,7 +439,7 @@ export default function LandingPage() {
                             className="mt-2 h-8 md:translate-y-2 md:transition-all md:duration-300 md:group-hover:translate-y-0"
                             asChild
                           >
-                            <Link href={item.link || "/register"}>{buttonLabels[index % buttonLabels.length]}</Link>
+                            <Link href={item.link || "https://app.mycookflex.com/login"}>{buttonLabels[index % buttonLabels.length]}</Link>
                           </Button>
                         </div>
                       </div>
@@ -467,7 +467,7 @@ export default function LandingPage() {
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Button size="lg" asChild>
-                <Link href="/register">Démarrez votre essai gratuit</Link>
+                <Link href="https://app.mycookflex.com/login">Démarrez votre essai gratuit</Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
                  <Link href="#features">Découvrir les fonctionnalités</Link>
@@ -527,7 +527,7 @@ export default function LandingPage() {
             </div>
              <div className="mt-12 text-center">
                 <Button variant="outline" asChild>
-                    <Link href="/register">Voir plus de suggestions</Link>
+                    <Link href="https://app.mycookflex.com/login">Voir plus de suggestions</Link>
                 </Button>
             </div>
           </div>
@@ -640,7 +640,7 @@ export default function LandingPage() {
                 </Dialog>
               ) : (
                 <Button asChild>
-                    <Link href="/register">
+                    <Link href="https://app.mycookflex.com/login">
                         <PlusCircle className="mr-2 h-4 w-4" />
                         Ajouter mon avis
                     </Link>
@@ -661,7 +661,7 @@ export default function LandingPage() {
             </p>
             <div className="mt-8">
               <Button size="lg" asChild>
-                <Link href="/register">Rejoindre la bêta gratuitement</Link>
+                <Link href="https://app.mycookflex.com/login">Rejoindre la bêta gratuitement</Link>
               </Button>
             </div>
           </div>
@@ -755,7 +755,5 @@ export default function LandingPage() {
     </div>
   );
 }
-
-    
 
     

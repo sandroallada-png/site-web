@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Button } from '@/components/ui/button';
@@ -113,7 +114,7 @@ export default function AboutPage() {
             </p>
             <div className="mt-8">
               <Button size="lg" asChild>
-                <Link href="/register">Commencer mon plan gratuit</Link>
+                <Link href="https://app.mycookflex.com/login">Commencer mon plan gratuit</Link>
               </Button>
             </div>
           </div>
@@ -139,3 +140,5 @@ export default function AboutPage() {
     </div>
   );
 }
+
+    
